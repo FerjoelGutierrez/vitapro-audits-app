@@ -1,0 +1,21 @@
+{
+  "name": "auditoriaVitaproCRM",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Auditoría Vitapro CRM - full stack enterprise web application",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "setup": "npm install && npm run install:workspaces",
+    "install:workspaces": "npm install --workspaces",
+    "dev": "concurrently \"npm run dev --workspace backend\" \"npm run dev --workspace frontend\"",
+    "start": "npm run start --workspace backend",
+    "build": "npm run build --workspace frontend",
+    "lint": "npm run lint --workspace frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}

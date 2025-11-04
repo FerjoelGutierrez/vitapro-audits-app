@@ -1,0 +1,12 @@
+node_modules
+.env
+dist
+coverage
+frontend/node_modules
+frontend/dist
+backend/node_modules
+backend/.env
+backend/uploads
+public/uploads
+*.log
+package-lock.json
