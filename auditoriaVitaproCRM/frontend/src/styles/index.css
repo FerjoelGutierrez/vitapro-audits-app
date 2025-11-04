@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-vitapro-gray text-slate-800 font-sans;
+}
+
+.dark body {
+  @apply bg-slate-900 text-slate-100;
+}
